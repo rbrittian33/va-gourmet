@@ -2,6 +2,7 @@ import { NestFactory } from '@nestjs/core';
 import { ValidationPipe } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { AppModule } from './app.module';
+import { HttpExceptionFilter } from './common/filters/http-exception.filter';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
@@ -15,6 +16,9 @@ async function bootstrap() {
     origin: corsOrigin,
     credentials: true,
   });
+
+  // Global exception filter
+  app.useGlobalFilters(new HttpExceptionFilter());
 
   // Global validation pipe
   app.useGlobalPipes(
@@ -32,8 +36,10 @@ async function bootstrap() {
   app.setGlobalPrefix('api');
 
   await app.listen(port);
-  console.log(`🚀 VA Gourmet API is running on: http://localhost:${port}/api`);
+  console.log(`\n🚀 VA Gourmet API is running on: http://localhost:${port}/api`);
   console.log(`📱 Serving veterans with pride and style!`);
+  console.log(`\n📊 API Documentation: http://localhost:${port}/api`);
+  console.log(`🔗 CORS enabled for: ${corsOrigin.join(', ')}\n`);
 }
 
 bootstrap();

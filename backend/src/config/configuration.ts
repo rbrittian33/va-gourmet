@@ -1,7 +1,7 @@
 export default () => ({
-  port: parseInt(process.env.PORT, 10) || 3000,
+  port: parseInt(process.env.PORT || '3000', 10),
   database: {
-    url: process.env.DATABASE_URL,
+    url: process.env.DATABASE_URL || 'postgresql://postgres:password@localhost:5432/va_gourmet',
   },
   jwt: {
     secret: process.env.JWT_SECRET || 'change-me-in-production',
@@ -11,6 +11,6 @@ export default () => ({
     origin: process.env.CORS_ORIGIN?.split(',') || ['http://localhost:19006'],
   },
   websocket: {
-    port: parseInt(process.env.WEBSOCKET_PORT, 10) || 3001,
+    port: parseInt(process.env.WEBSOCKET_PORT || '3001', 10),
   },
 });
