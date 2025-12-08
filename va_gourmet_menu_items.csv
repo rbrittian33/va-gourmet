@@ -1,0 +1,125 @@
+category,subcategory,item_name,description,carb_servings,options,special_notes,high_sodium
+Breakfast,Hot Cereal,Oatmeal,,1,"Brown Sugar|Raisins|Cheese",,false
+Breakfast,Hot Cereal,Grits,,1,,,false
+Breakfast,Hot Cereal,Cream of Wheat,,1,,,false
+Breakfast,Cold Cereal,Cheerios,,1,,,false
+Breakfast,Cold Cereal,Rice Chex,,1,,,false
+Breakfast,Cold Cereal,Corn Flakes,,1,,,false
+Breakfast,Cold Cereal,Raisin Bran,,2,,,false
+Breakfast,Cold Cereal,Frosted Flakes,,2,,,false
+Breakfast,Hot Entrees,Two Eggs,,0,"Over Medium|Fried|Scrambled|Boiled",One egg available on request,false
+Breakfast,Hot Entrees,Two Buttermilk Pancakes,,2,,,false
+Breakfast,Hot Entrees,Two Slices of French Toast,,3,,,false
+Breakfast,Hot Entrees,Breakfast Sandwich,Egg and Cheese,2,,,false
+Breakfast,Scrambled Egg Station,Cheese Eggs,,0,,,false
+Breakfast,Scrambled Egg Station,Ham and Cheese Eggs,,0,,,false
+Breakfast,Scrambled Egg Station,Veggie and Cheese Eggs,,0,,,false
+Breakfast,Scrambled Egg Station,Everything Eggs,,0,,,false
+Breakfast,Sides,2 Bacon Strips,,0,"Pork|Turkey",,true
+Breakfast,Sides,Sausage Patty,,0,"Pork|Turkey",,true
+Breakfast,Sides,Pork Sausage Link,,0,,,true
+Breakfast,Sides,Breakfast Potatoes,,1,,,false
+Breakfast,Bakery,English Muffin,,2,,,false
+Breakfast,Bakery,Bagel,,2,,,false
+Breakfast,Bakery,Toast,,1,"White|Wheat",,false
+Breakfast,Fruits,Fresh Fruit Cup,,1,,,false
+Breakfast,Fruits,Banana,,1,,,false
+Breakfast,Fruits,Grapes,,1,,,false
+Breakfast,Fruits,Apple Slices,,1,,,false
+Breakfast,Fruits,Orange Slices,,1,,,false
+Breakfast,Fruits,Applesauce,,1,,,false
+Breakfast,Fruits,Chilled Peaches,,1,,,false
+Breakfast,Fruits,Chilled Pears,,1,,,false
+Breakfast,Fruits,Chilled Mandarin Oranges,,1,,,false
+Breakfast,Yogurt,Vanilla Yogurt,,1,,,false
+Breakfast,Yogurt,Strawberry Yogurt,,1,,,false
+Breakfast,Yogurt,Blueberry Yogurt,,1,,,false
+Breakfast,Yogurt,Peach Yogurt,,1,,,false
+Lunch & Dinner,Soups,Vegetable Soup,,1,,,true
+Lunch & Dinner,Soups,Chicken Noodle Soup,,0.5,,,true
+Lunch & Dinner,Soups,Tomato Soup,,1,,,true
+Lunch & Dinner,Entree Salads,Chef Salad,"Turkey, Ham, Eggs, Cheese, Vegetables",1,,,false
+Lunch & Dinner,Entree Salads,Grilled Chicken Caesar Salad,,1,,,false
+Lunch & Dinner,Entree Salads,Protein Plate,"Egg, Swiss Cheese, Vegetables, Peanuts",0,,,false
+Lunch & Dinner,Entree Salads,Garden Greens with Protein,,0,"Grilled Chicken|Tuna Salad|Chicken Salad",,false
+Lunch & Dinner,Deli,Ham Sandwich,,0,"White Bread|Wheat Bread|Roll|Wrap",Choose bread type,false
+Lunch & Dinner,Deli,Turkey Sandwich,,0,"White Bread|Wheat Bread|Roll|Wrap",Choose bread type,false
+Lunch & Dinner,Deli,Roast Beef Sandwich,,0,"White Bread|Wheat Bread|Roll|Wrap",Choose bread type,false
+Lunch & Dinner,Deli,Tuna Salad Sandwich,,0,"White Bread|Wheat Bread|Roll|Wrap",Choose bread type,false
+Lunch & Dinner,Deli,Chicken Salad Sandwich,,0,"White Bread|Wheat Bread|Roll|Wrap",Choose bread type,false
+Lunch & Dinner,Deli,Peanut Butter and Jelly,,2,,,false
+Lunch & Dinner,Grill,Hamburger,,2,,,false
+Lunch & Dinner,Grill,Cheeseburger,,2,,,false
+Lunch & Dinner,Grill,Garden Burger,,4,,,false
+Lunch & Dinner,Grill,Grilled Cheese,,2,,,false
+Lunch & Dinner,Grill,Grilled Ham and Cheese,,2,,,false
+Lunch & Dinner,Grill,Chicken Tenders,,1,,,false
+Lunch & Dinner,Grill,Grilled Chicken Breast,,0,,,false
+Lunch & Dinner,Grill,Cheese Quesadilla,,2,"Plain|With Chicken|With Veggie",,false
+Lunch & Dinner,Pizza,Personal Pizza,,4,,Your choice of toppings,false
+Lunch & Dinner,Sides,Baby Carrots,,0,,,false
+Lunch & Dinner,Sides,Side Salad,,0,,,false
+Lunch & Dinner,Sides,Macaroni and Cheese,,2,,,false
+Lunch & Dinner,Sides,Mashed Potatoes,,1,,,false
+Lunch & Dinner,Sides,French Fries,,1,,,false
+Lunch & Dinner,Sides,Pretzels,,1,,,true
+Lunch & Dinner,Sides,Baked Potato Chips,,1,,,false
+Lunch & Dinner,Desserts,Any Fruit,,1,,,false
+Lunch & Dinner,Desserts,Chocolate Chip Cookie,,3,,,false
+Lunch & Dinner,Desserts,Sugar Cookie,,2,,,false
+Lunch & Dinner,Desserts,Chocolate Pudding,,2,,,false
+Lunch & Dinner,Desserts,Vanilla Pudding,,2,,,false
+Lunch & Dinner,Desserts,Vanilla Ice Cream,,2,,,false
+Lunch & Dinner,Desserts,Sherbet,,2,,,false
+Lunch & Dinner,Desserts,Strawberry Gelatin,,1,,,false
+Lunch & Dinner,Desserts,Orange Gelatin,,1,,,false
+Lunch & Dinner,No Sugar Added Desserts,Chocolate Pudding (NSA),,1,,,false
+Lunch & Dinner,No Sugar Added Desserts,Vanilla Pudding (NSA),,1,,,false
+Lunch & Dinner,No Sugar Added Desserts,Strawberry Gelatin (NSA),,0,,,false
+Lunch & Dinner,No Sugar Added Desserts,Orange Gelatin (NSA),,0,,,false
+Beverages,Milk,1% Milk,,1,,,false
+Beverages,Milk,Skim Milk,,1,,,false
+Beverages,Milk,Low Fat Chocolate Milk,,2,,,false
+Beverages,Milk,Lactaid,,1,,,false
+Beverages,Milk,Soy Milk,,1,,,false
+Beverages,Juice,Apple Juice,,1,,,false
+Beverages,Juice,Cranberry Juice,,1,,,false
+Beverages,Juice,Orange Juice,,1,,,false
+Beverages,Juice,Prune Juice,,2,,,false
+Beverages,Juice,V8,,0,"Regular|Low Salt",,true
+Beverages,Hot Beverages,Coffee,,0,"Regular|Decaf",,false
+Beverages,Hot Beverages,Hot Tea,,0,"Regular|Decaf",,false
+Beverages,Hot Beverages,Hot Chocolate,,1,,,false
+Beverages,Hot Beverages,Hot Chocolate (Sugar-Free),,1,,,false
+Beverages,Cold Beverages,Iced Tea (Unsweetened),,0,,,false
+Beverages,Cold Beverages,Iced Tea (Unsweetened Decaf),,0,,,false
+Beverages,Cold Beverages,Iced Tea (Sweetened),,1,,,false
+Beverages,Cold Beverages,Lemonade,,1,,,false
+Beverages,Cold Beverages,Diet Lemonade,,0,,,false
+Beverages,Cold Beverages,Flavored Water,,0,"Tropical Mango|Lemon Lime",,false
+Condiments,Condiments,Salt,,0,,,true
+Condiments,Condiments,Pepper,,0,,,false
+Condiments,Condiments,Ketchup,,0,,,false
+Condiments,Condiments,Mustard,,0,,,false
+Condiments,Condiments,Tartar Sauce,,0,,,false
+Condiments,Condiments,Salsa,,0,,,false
+Condiments,Condiments,Soy Sauce,,0,,,true
+Condiments,Condiments,Butter,,0,,,false
+Condiments,Condiments,Margarine,,0,,,false
+Condiments,Condiments,Sugar,,0,,,false
+Condiments,Condiments,Equal,,0,,,false
+Condiments,Condiments,Jelly,,0.5,,,false
+Condiments,Condiments,Diet Jelly,,0,,,false
+Condiments,Condiments,Syrup,,1,,,false
+Condiments,Condiments,Diet Syrup,,0,,,false
+Condiments,Condiments,Hot Sauce,,0,,,false
+Condiments,Condiments,Relish,,0,,,false
+Condiments,Condiments,Sour Cream,,0,,,false
+Condiments,Condiments,Cream Cheese,,0,,,false
+Condiments,Condiments,Lemon Juice,,0,,,false
+Condiments,Condiments,Parmesan Cheese,,0,,,false
+Condiments,Condiments,Barbecue Sauce,,1,,,true
+Condiments,Condiments,Mayonnaise,,0,,,false
+Condiments,Condiments,Herb Seasoning,,0,,,false
+Condiments,Condiments,Saltines,,1,,,true
+Condiments,Condiments,Graham Crackers,,1,,,false

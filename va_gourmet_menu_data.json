@@ -1,0 +1,576 @@
+{
+  "restaurant_info": {
+    "name": "VA Gourmet",
+    "location": "Perry Point VA Medical Center",
+    "tagline": "Feeding Our Veterans with Pride and Style",
+    "contact": {
+      "inside_campus": "ext. 21022",
+      "outside_campus": "410-842-1022"
+    },
+    "menu_type": "Enhanced Dining - Always Available"
+  },
+  "menu": {
+    "breakfast": {
+      "cereal": {
+        "hot_cereal": [
+          {
+            "name": "Oatmeal",
+            "carb_servings": 1,
+            "toppings": ["Brown Sugar (1 carb)", "Raisins (1 carb)", "Cheese"]
+          },
+          {
+            "name": "Grits",
+            "carb_servings": 1
+          },
+          {
+            "name": "Cream of Wheat",
+            "carb_servings": 1
+          }
+        ],
+        "cold_cereal": [
+          {
+            "name": "Cheerios",
+            "carb_servings": 1
+          },
+          {
+            "name": "Rice Chex",
+            "carb_servings": 1
+          },
+          {
+            "name": "Corn Flakes",
+            "carb_servings": 1
+          },
+          {
+            "name": "Raisin Bran",
+            "carb_servings": 2
+          },
+          {
+            "name": "Frosted Flakes",
+            "carb_servings": 2
+          }
+        ]
+      },
+      "hot_entrees": [
+        {
+          "name": "Two Eggs",
+          "styles": ["Over Medium", "Fried", "Scrambled", "Boiled"],
+          "note": "One egg available on request",
+          "carb_servings": 0
+        },
+        {
+          "name": "Two Buttermilk Pancakes",
+          "carb_servings": 2
+        },
+        {
+          "name": "Two Slices of French Toast",
+          "carb_servings": 3
+        },
+        {
+          "name": "Breakfast Sandwich, Egg and Cheese",
+          "carb_servings": 2
+        }
+      ],
+      "scrambled_egg_station": {
+        "description": "Choose from the following",
+        "options": [
+          "Cheese",
+          "Ham and Cheese",
+          "Veggie and Cheese",
+          "Everything"
+        ]
+      },
+      "sides": [
+        {
+          "name": "2 Bacon Strips",
+          "options": ["Pork", "Turkey"],
+          "carb_servings": 0
+        },
+        {
+          "name": "Sausage Patty",
+          "options": ["Pork", "Turkey"],
+          "carb_servings": 0
+        },
+        {
+          "name": "Pork Sausage Link",
+          "carb_servings": 0
+        },
+        {
+          "name": "Breakfast Potatoes",
+          "carb_servings": 1
+        }
+      ],
+      "bakery": [
+        {
+          "name": "English Muffin",
+          "carb_servings": 2
+        },
+        {
+          "name": "Bagel",
+          "carb_servings": 2
+        },
+        {
+          "name": "Toast",
+          "options": ["White", "Wheat"],
+          "carb_servings": 1
+        }
+      ],
+      "fruits_and_yogurt": {
+        "fruits": [
+          {
+            "name": "Fresh Fruit Cup",
+            "carb_servings": 1
+          },
+          {
+            "name": "Banana",
+            "carb_servings": 1
+          },
+          {
+            "name": "Grapes",
+            "carb_servings": 1
+          },
+          {
+            "name": "Apple Slices",
+            "carb_servings": 1
+          },
+          {
+            "name": "Orange Slices",
+            "carb_servings": 1
+          },
+          {
+            "name": "Applesauce",
+            "carb_servings": 1
+          },
+          {
+            "name": "Chilled Peaches",
+            "carb_servings": 1
+          },
+          {
+            "name": "Chilled Pears",
+            "carb_servings": 1
+          },
+          {
+            "name": "Chilled Mandarin Oranges",
+            "carb_servings": 1
+          }
+        ],
+        "yogurt": [
+          {
+            "name": "Vanilla Yogurt",
+            "carb_servings": 1
+          },
+          {
+            "name": "Strawberry Yogurt",
+            "carb_servings": 1
+          },
+          {
+            "name": "Blueberry Yogurt",
+            "carb_servings": 1
+          },
+          {
+            "name": "Peach Yogurt",
+            "carb_servings": 1
+          }
+        ]
+      }
+    },
+    "lunch_dinner": {
+      "soups": [
+        {
+          "name": "Vegetable Soup",
+          "carb_servings": 1
+        },
+        {
+          "name": "Chicken Noodle Soup",
+          "carb_servings": 0.5
+        },
+        {
+          "name": "Tomato Soup",
+          "carb_servings": 1
+        }
+      ],
+      "entree_salad_plates": [
+        {
+          "name": "Chef Salad",
+          "description": "Turkey, Ham, Eggs, Cheese, and a mix of Vegetables",
+          "carb_servings": 1
+        },
+        {
+          "name": "Grilled Chicken Caesar Salad",
+          "carb_servings": 1
+        },
+        {
+          "name": "Protein Plate",
+          "description": "Egg, Swiss Cheese, Vegetables and Peanuts",
+          "carb_servings": 0
+        },
+        {
+          "name": "Garden Greens",
+          "protein_options": ["Grilled Chicken", "Tuna Salad", "Chicken Salad"],
+          "carb_servings": 0
+        }
+      ],
+      "salad_dressings": {
+        "regular": ["Ranch", "Italian", "French", "Balsamic Vinaigrette"],
+        "fat_free": ["Ranch", "Italian", "French", "Balsamic Vinaigrette"]
+      },
+      "deli_favorites": {
+        "meats": [
+          "Ham",
+          "Turkey",
+          "Roast Beef",
+          "Tuna Salad",
+          "Chicken Salad"
+        ],
+        "special": [
+          {
+            "name": "Peanut Butter and Jelly",
+            "carb_servings": 2
+          }
+        ],
+        "bread": [
+          {
+            "name": "White",
+            "carb_servings": 2
+          },
+          {
+            "name": "Wheat",
+            "carb_servings": 2
+          },
+          {
+            "name": "Roll",
+            "carb_servings": 2
+          },
+          {
+            "name": "Tortilla Wrap",
+            "carb_servings": 2
+          }
+        ]
+      },
+      "from_our_grill": [
+        {
+          "name": "Hamburger",
+          "carb_servings": 2
+        },
+        {
+          "name": "Cheeseburger",
+          "carb_servings": 2
+        },
+        {
+          "name": "Garden Burger",
+          "carb_servings": 4
+        },
+        {
+          "name": "Grilled Cheese",
+          "carb_servings": 2
+        },
+        {
+          "name": "Grilled Ham and Cheese",
+          "carb_servings": 2
+        },
+        {
+          "name": "Chicken Tenders",
+          "carb_servings": 1
+        },
+        {
+          "name": "Grilled Chicken Breast",
+          "carb_servings": 0
+        },
+        {
+          "name": "Cheese Quesadilla",
+          "options": ["Plain", "With Chicken", "With Veggie"],
+          "carb_servings": 2
+        }
+      ],
+      "add_ons": {
+        "toppings": ["Lettuce", "Tomato", "Pickle", "Onion"],
+        "cheeses": ["Cheddar", "Swiss", "Provolone"],
+        "note": "Available on request for Deli and Grill items"
+      },
+      "pizza": [
+        {
+          "name": "Personal Pizza with Your Choice of Toppings",
+          "carb_servings": 4
+        }
+      ],
+      "side_dishes": [
+        {
+          "name": "Baby Carrots",
+          "carb_servings": 0
+        },
+        {
+          "name": "Side Salad",
+          "carb_servings": 0
+        },
+        {
+          "name": "Macaroni and Cheese",
+          "carb_servings": 2
+        },
+        {
+          "name": "Mashed Potatoes",
+          "carb_servings": 1
+        },
+        {
+          "name": "French Fries",
+          "carb_servings": 1
+        },
+        {
+          "name": "Pretzels",
+          "carb_servings": 1
+        },
+        {
+          "name": "Baked Potato Chips",
+          "carb_servings": 1
+        }
+      ],
+      "desserts": {
+        "regular": {
+          "fruit": [
+            {
+              "name": "Any Fruit",
+              "carb_servings": 1
+            }
+          ],
+          "cookies": [
+            {
+              "name": "Chocolate Chip Cookie",
+              "carb_servings": 3
+            },
+            {
+              "name": "Sugar Cookie",
+              "carb_servings": 2
+            }
+          ],
+          "pudding": [
+            {
+              "name": "Chocolate Pudding",
+              "carb_servings": 2
+            },
+            {
+              "name": "Vanilla Pudding",
+              "carb_servings": 2
+            }
+          ],
+          "frozen": [
+            {
+              "name": "Vanilla Ice Cream",
+              "carb_servings": 2
+            },
+            {
+              "name": "Sherbet",
+              "carb_servings": 2
+            }
+          ],
+          "gelatin": [
+            {
+              "name": "Strawberry Gelatin",
+              "carb_servings": 1
+            },
+            {
+              "name": "Orange Gelatin",
+              "carb_servings": 1
+            }
+          ]
+        },
+        "no_sugar_added": {
+          "pudding": [
+            {
+              "name": "Chocolate Pudding",
+              "carb_servings": 1
+            },
+            {
+              "name": "Vanilla Pudding",
+              "carb_servings": 1
+            }
+          ],
+          "gelatin": [
+            {
+              "name": "Strawberry Gelatin",
+              "carb_servings": 0
+            },
+            {
+              "name": "Orange Gelatin",
+              "carb_servings": 0
+            }
+          ]
+        }
+      }
+    },
+    "beverages": {
+      "milk": [
+        {
+          "name": "1% Milk",
+          "carb_servings": 1
+        },
+        {
+          "name": "Skim Milk",
+          "carb_servings": 1
+        },
+        {
+          "name": "Low Fat Chocolate Milk",
+          "carb_servings": 2
+        },
+        {
+          "name": "Lactaid",
+          "carb_servings": 1
+        },
+        {
+          "name": "Soy Milk",
+          "carb_servings": 1
+        }
+      ],
+      "juice": [
+        {
+          "name": "Apple Juice",
+          "carb_servings": 1
+        },
+        {
+          "name": "Cranberry Juice",
+          "carb_servings": 1
+        },
+        {
+          "name": "Orange Juice",
+          "carb_servings": 1
+        },
+        {
+          "name": "Prune Juice",
+          "carb_servings": 2
+        },
+        {
+          "name": "V8",
+          "options": ["Regular", "Low Salt"],
+          "carb_servings": 0
+        }
+      ],
+      "hot_beverages": [
+        {
+          "name": "Coffee",
+          "options": ["Regular", "Non-Dairy Creamer"],
+          "carb_servings": 0
+        },
+        {
+          "name": "Hot Tea",
+          "options": ["Regular", "Decaf"],
+          "carb_servings": 0
+        },
+        {
+          "name": "Hot Chocolate",
+          "types": [
+            {
+              "name": "Regular",
+              "carb_servings": 1
+            },
+            {
+              "name": "Sugar-Free",
+              "carb_servings": 1
+            }
+          ]
+        }
+      ],
+      "cold_beverages": [
+        {
+          "name": "Iced Tea",
+          "options": [
+            {
+              "name": "Unsweetened",
+              "carb_servings": 0
+            },
+            {
+              "name": "Unsweetened Decaf",
+              "carb_servings": 0
+            },
+            {
+              "name": "Sweetened",
+              "carb_servings": 1
+            }
+          ]
+        },
+        {
+          "name": "Lemonade",
+          "carb_servings": 1
+        },
+        {
+          "name": "Diet Lemonade",
+          "carb_servings": 0
+        },
+        {
+          "name": "Flavored Water",
+          "flavors": ["Tropical Mango", "Lemon Lime"],
+          "carb_servings": 0
+        }
+      ]
+    },
+    "condiments": [
+      "Salt",
+      "Pepper",
+      "Ketchup",
+      "Mustard",
+      "Tartar Sauce",
+      "Salsa",
+      "Soy Sauce",
+      "Butter",
+      "Margarine",
+      "Sugar",
+      "Equal",
+      {"name": "Jelly", "carb_servings": 0.5},
+      "Diet Jelly",
+      {"name": "Syrup", "carb_servings": 1},
+      "Diet Syrup",
+      "Hot Sauce",
+      "Relish",
+      "Sour Cream",
+      "Cream Cheese",
+      "Lemon Juice",
+      "Parmesan Cheese",
+      {"name": "Barbecue Sauce", "carb_servings": 1},
+      "Mayonnaise",
+      "Herb Seasoning",
+      {"name": "Saltines", "carb_servings": 1},
+      {"name": "Graham Crackers", "carb_servings": 1}
+    ],
+    "special_diets": {
+      "clear_liquid": {
+        "beverages": [
+          "All Clear Teas",
+          "Flavored Water",
+          "Lemonade"
+        ],
+        "juices": [
+          {"name": "Apple Juice", "carb_servings": 1},
+          {"name": "Cranberry Juice", "carb_servings": 1},
+          {"name": "Orange Juice", "carb_servings": 1}
+        ],
+        "broth": ["Beef", "Chicken", "Vegetable"],
+        "italian_ice": [
+          {"name": "Lemon", "carb_servings": 1},
+          {"name": "Orange", "carb_servings": 1}
+        ],
+        "gelatin": [
+          {"name": "Strawberry", "carb_servings": 1}
+        ],
+        "sugar_free_gelatin": ["Strawberry", "Orange"]
+      },
+      "full_liquid": {
+        "note": "All Clear Liquid items plus the following",
+        "soups": [
+          {"name": "Tomato Soup", "carb_servings": 1},
+          {"name": "Strained Cream of Chicken Soup", "carb_servings": 1}
+        ],
+        "pudding": [
+          {"name": "Chocolate", "carb_servings": 2},
+          {"name": "Vanilla", "carb_servings": 2}
+        ],
+        "ice_cream": [
+          {"name": "Chocolate", "carb_servings": 1},
+          {"name": "Vanilla", "carb_servings": 1},
+          {"name": "Strawberry", "carb_servings": 1}
+        ]
+      }
+    }
+  },
+  "dietary_notes": {
+    "carb_serving_info": "(1) = 1 Carbohydrate Serving",
+    "high_sodium": "⚡ = High Sodium Food",
+    "carb_servings_per_meal": "It is generally recommended that you eat approximately 4 to 6 carbohydrate servings (60-90 grams) per meal",
+    "special_diets": "A VA Gourmet Ambassador will assist you in selecting an appropriate amount of carbohydrates at each meal and is available to answer your general questions. The Registered Dietitian assigned to your floor can be contacted to address more detailed questions pertaining to your diet and diabetes."
+  }
+}

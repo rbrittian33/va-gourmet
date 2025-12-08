@@ -1,0 +1,223 @@
+{
+  "menuItemIcons": {
+    "breakfast": {
+      "hotCereal": {
+        "Oatmeal": { "icon": "bowl-mix", "library": "MaterialCommunityIcons" },
+        "Grits": { "icon": "bowl", "library": "MaterialCommunityIcons" },
+        "Cream of Wheat": { "icon": "bowl-mix-outline", "library": "MaterialCommunityIcons" }
+      },
+      "coldCereal": {
+        "Cheerios": { "icon": "grain", "library": "MaterialCommunityIcons" },
+        "Rice Chex": { "icon": "barley", "library": "MaterialCommunityIcons" },
+        "Corn Flakes": { "icon": "barley", "library": "MaterialCommunityIcons" },
+        "Raisin Bran": { "icon": "fruit-grapes", "library": "MaterialCommunityIcons" },
+        "Frosted Flakes": { "icon": "barley", "library": "MaterialCommunityIcons" }
+      },
+      "eggs": {
+        "Two Eggs": { "icon": "egg", "library": "MaterialCommunityIcons" },
+        "Scrambled": { "icon": "egg-fried", "library": "MaterialCommunityIcons" },
+        "Fried": { "icon": "egg-fried", "library": "MaterialCommunityIcons" },
+        "Boiled": { "icon": "egg", "library": "MaterialCommunityIcons" },
+        "Over Medium": { "icon": "egg-fried", "library": "MaterialCommunityIcons" }
+      },
+      "entrees": {
+        "Pancakes": { "icon": "cake-layered", "library": "MaterialCommunityIcons" },
+        "French Toast": { "icon": "baguette", "library": "MaterialCommunityIcons" },
+        "Breakfast Sandwich": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Breakfast Burrito": { "icon": "wrap", "library": "MaterialCommunityIcons" }
+      },
+      "sides": {
+        "Bacon": { "icon": "food-steak", "library": "MaterialCommunityIcons" },
+        "Sausage Patty": { "icon": "food-hot-dog", "library": "MaterialCommunityIcons" },
+        "Sausage Link": { "icon": "food-hot-dog", "library": "MaterialCommunityIcons" },
+        "Breakfast Potatoes": { "icon": "potato", "library": "MaterialCommunityIcons" }
+      },
+      "bakery": {
+        "Toast": { "icon": "toaster", "library": "MaterialCommunityIcons" },
+        "Bagel": { "icon": "food-croissant", "library": "MaterialCommunityIcons" },
+        "English Muffin": { "icon": "baguette", "library": "MaterialCommunityIcons" }
+      },
+      "fruits": {
+        "Banana": { "icon": "food-apple", "library": "MaterialCommunityIcons" },
+        "Apple Slices": { "icon": "food-apple", "library": "MaterialCommunityIcons" },
+        "Orange Slices": { "icon": "fruit-citrus", "library": "MaterialCommunityIcons" },
+        "Grapes": { "icon": "fruit-grapes", "library": "MaterialCommunityIcons" },
+        "Fresh Fruit Cup": { "icon": "bowl", "library": "MaterialCommunityIcons" },
+        "Applesauce": { "icon": "food-apple", "library": "MaterialCommunityIcons" },
+        "Chilled Peaches": { "icon": "fruit-pineapple", "library": "MaterialCommunityIcons" },
+        "Chilled Pears": { "icon": "fruit-watermelon", "library": "MaterialCommunityIcons" },
+        "Chilled Mandarin Oranges": { "icon": "fruit-citrus", "library": "MaterialCommunityIcons" }
+      },
+      "yogurt": {
+        "Vanilla Yogurt": { "icon": "cup", "library": "MaterialCommunityIcons" },
+        "Strawberry Yogurt": { "icon": "cup", "library": "MaterialCommunityIcons" },
+        "Blueberry Yogurt": { "icon": "cup", "library": "MaterialCommunityIcons" },
+        "Peach Yogurt": { "icon": "cup", "library": "MaterialCommunityIcons" }
+      }
+    },
+    "lunchDinner": {
+      "soups": {
+        "Vegetable Soup": { "icon": "bowl-mix", "library": "MaterialCommunityIcons" },
+        "Chicken Noodle Soup": { "icon": "bowl-mix", "library": "MaterialCommunityIcons" },
+        "Tomato Soup": { "icon": "bowl-mix", "library": "MaterialCommunityIcons" }
+      },
+      "salads": {
+        "Chef Salad": { "icon": "food-variant", "library": "MaterialCommunityIcons" },
+        "Caesar Salad": { "icon": "leaf", "library": "MaterialCommunityIcons" },
+        "Garden Greens": { "icon": "leaf", "library": "MaterialCommunityIcons" },
+        "Side Salad": { "icon": "leaf", "library": "MaterialCommunityIcons" },
+        "Protein Plate": { "icon": "food-variant", "library": "MaterialCommunityIcons" }
+      },
+      "deli": {
+        "Ham Sandwich": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Turkey Sandwich": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Roast Beef Sandwich": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Tuna Salad Sandwich": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Chicken Salad Sandwich": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Peanut Butter and Jelly": { "icon": "hamburger", "library": "MaterialCommunityIcons" }
+      },
+      "grill": {
+        "Hamburger": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Cheeseburger": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Garden Burger": { "icon": "hamburger", "library": "MaterialCommunityIcons" },
+        "Hot Dog": { "icon": "food-hot-dog", "library": "MaterialCommunityIcons" },
+        "Grilled Cheese": { "icon": "cheese", "library": "MaterialCommunityIcons" },
+        "Grilled Ham and Cheese": { "icon": "cheese", "library": "MaterialCommunityIcons" },
+        "Chicken Tenders": { "icon": "food-drumstick", "library": "MaterialCommunityIcons" },
+        "Grilled Chicken": { "icon": "food-drumstick", "library": "MaterialCommunityIcons" },
+        "Quesadilla": { "icon": "tortilla", "library": "MaterialCommunityIcons" }
+      },
+      "pizza": {
+        "Personal Pizza": { "icon": "pizza", "library": "MaterialCommunityIcons" }
+      },
+      "sides": {
+        "French Fries": { "icon": "french-fries", "library": "MaterialCommunityIcons" },
+        "Mashed Potatoes": { "icon": "food-variant", "library": "MaterialCommunityIcons" },
+        "Macaroni and Cheese": { "icon": "pasta", "library": "MaterialCommunityIcons" },
+        "Baby Carrots": { "icon": "carrot", "library": "MaterialCommunityIcons" },
+        "Pretzels": { "icon": "pretzel", "library": "MaterialCommunityIcons" },
+        "Baked Potato Chips": { "icon": "poker-chip", "library": "MaterialCommunityIcons" }
+      },
+      "desserts": {
+        "Cookie": { "icon": "cookie", "library": "MaterialCommunityIcons" },
+        "Chocolate Chip Cookie": { "icon": "cookie", "library": "MaterialCommunityIcons" },
+        "Sugar Cookie": { "icon": "cookie", "library": "MaterialCommunityIcons" },
+        "Ice Cream": { "icon": "ice-cream", "library": "MaterialCommunityIcons" },
+        "Vanilla Ice Cream": { "icon": "ice-cream", "library": "MaterialCommunityIcons" },
+        "Sherbet": { "icon": "ice-cream", "library": "MaterialCommunityIcons" },
+        "Pudding": { "icon": "cup", "library": "MaterialCommunityIcons" },
+        "Chocolate Pudding": { "icon": "cup", "library": "MaterialCommunityIcons" },
+        "Vanilla Pudding": { "icon": "cup", "library": "MaterialCommunityIcons" },
+        "Gelatin": { "icon": "cup-outline", "library": "MaterialCommunityIcons" },
+        "Strawberry Gelatin": { "icon": "cup-outline", "library": "MaterialCommunityIcons" },
+        "Orange Gelatin": { "icon": "cup-outline", "library": "MaterialCommunityIcons" }
+      }
+    },
+    "beverages": {
+      "milk": {
+        "1% Milk": { "icon": "cup-water", "library": "MaterialCommunityIcons" },
+        "Skim Milk": { "icon": "cup-water", "library": "MaterialCommunityIcons" },
+        "Chocolate Milk": { "icon": "cup-water", "library": "MaterialCommunityIcons" },
+        "Lactaid": { "icon": "cup-water", "library": "MaterialCommunityIcons" },
+        "Soy Milk": { "icon": "soy-sauce", "library": "MaterialCommunityIcons" }
+      },
+      "juice": {
+        "Apple Juice": { "icon": "food-apple", "library": "MaterialCommunityIcons" },
+        "Orange Juice": { "icon": "fruit-citrus", "library": "MaterialCommunityIcons" },
+        "Cranberry Juice": { "icon": "fruit-cherries", "library": "MaterialCommunityIcons" },
+        "Prune Juice": { "icon": "glass-cocktail", "library": "MaterialCommunityIcons" },
+        "V8": { "icon": "glass-cocktail", "library": "MaterialCommunityIcons" }
+      },
+      "hot": {
+        "Coffee": { "icon": "coffee", "library": "MaterialCommunityIcons" },
+        "Hot Tea": { "icon": "tea", "library": "MaterialCommunityIcons" },
+        "Hot Chocolate": { "icon": "cup", "library": "MaterialCommunityIcons" }
+      },
+      "cold": {
+        "Iced Tea": { "icon": "cup", "library": "MaterialCommunityIcons" },
+        "Lemonade": { "icon": "fruit-citrus", "library": "MaterialCommunityIcons" },
+        "Diet Lemonade": { "icon": "fruit-citrus-off", "library": "MaterialCommunityIcons" },
+        "Flavored Water": { "icon": "water", "library": "MaterialCommunityIcons" }
+      }
+    }
+  },
+  "categoryIcons": {
+    "Breakfast": { "icon": "weather-sunset-up", "library": "MaterialCommunityIcons", "color": "#FF9800" },
+    "Lunch & Dinner": { "icon": "silverware-fork-knife", "library": "MaterialCommunityIcons", "color": "#2196F3" },
+    "Beverages": { "icon": "cup", "library": "MaterialCommunityIcons", "color": "#00BCD4" },
+    "Desserts": { "icon": "cupcake", "library": "MaterialCommunityIcons", "color": "#E91E63" },
+    "Soups": { "icon": "bowl-mix", "library": "MaterialCommunityIcons", "color": "#FF5722" },
+    "Salads": { "icon": "leaf", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "Sandwiches": { "icon": "hamburger", "library": "MaterialCommunityIcons", "color": "#795548" },
+    "Grill": { "icon": "grill", "library": "MaterialCommunityIcons", "color": "#FF5722" },
+    "Pizza": { "icon": "pizza", "library": "MaterialCommunityIcons", "color": "#F44336" },
+    "Sides": { "icon": "food-variant", "library": "MaterialCommunityIcons", "color": "#FFC107" }
+  },
+  "navigationIcons": {
+    "home": { "icon": "home", "library": "MaterialCommunityIcons" },
+    "menu": { "icon": "food", "library": "MaterialCommunityIcons" },
+    "cart": { "icon": "cart", "library": "MaterialCommunityIcons" },
+    "orders": { "icon": "clipboard-list", "library": "MaterialCommunityIcons" },
+    "history": { "icon": "history", "library": "MaterialCommunityIcons" },
+    "favorites": { "icon": "heart", "library": "MaterialCommunityIcons" },
+    "profile": { "icon": "account", "library": "MaterialCommunityIcons" },
+    "settings": { "icon": "cog", "library": "MaterialCommunityIcons" },
+    "help": { "icon": "help-circle", "library": "MaterialCommunityIcons" },
+    "search": { "icon": "magnify", "library": "MaterialCommunityIcons" },
+    "filter": { "icon": "filter", "library": "MaterialCommunityIcons" },
+    "sort": { "icon": "sort", "library": "MaterialCommunityIcons" }
+  },
+  "actionIcons": {
+    "add": { "icon": "plus-circle", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "remove": { "icon": "minus-circle", "library": "MaterialCommunityIcons", "color": "#F44336" },
+    "edit": { "icon": "pencil", "library": "MaterialCommunityIcons", "color": "#2196F3" },
+    "delete": { "icon": "delete", "library": "MaterialCommunityIcons", "color": "#F44336" },
+    "close": { "icon": "close", "library": "MaterialCommunityIcons" },
+    "check": { "icon": "check", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "favorite": { "icon": "heart", "library": "MaterialCommunityIcons", "color": "#E91E63" },
+    "unfavorite": { "icon": "heart-outline", "library": "MaterialCommunityIcons" },
+    "share": { "icon": "share-variant", "library": "MaterialCommunityIcons", "color": "#2196F3" },
+    "info": { "icon": "information", "library": "MaterialCommunityIcons", "color": "#2196F3" }
+  },
+  "statusIcons": {
+    "pending": { "icon": "clock-outline", "library": "MaterialCommunityIcons", "color": "#FFC107" },
+    "confirmed": { "icon": "check-circle", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "inProgress": { "icon": "progress-clock", "library": "MaterialCommunityIcons", "color": "#2196F3" },
+    "ready": { "icon": "bell-ring", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "delivered": { "icon": "check-all", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "cancelled": { "icon": "close-circle", "library": "MaterialCommunityIcons", "color": "#F44336" }
+  },
+  "warningIcons": {
+    "highSodium": { "icon": "alert", "library": "MaterialCommunityIcons", "color": "#FF5722" },
+    "highCarbs": { "icon": "gauge-full", "library": "MaterialCommunityIcons", "color": "#FF5722" },
+    "allergen": { "icon": "alert-circle", "library": "MaterialCommunityIcons", "color": "#F44336" },
+    "spicy": { "icon": "chili-hot", "library": "MaterialCommunityIcons", "color": "#FF5722" }
+  },
+  "dietaryIcons": {
+    "vegetarian": { "icon": "leaf", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "vegan": { "icon": "sprout", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "glutenFree": { "icon": "barley-off", "library": "MaterialCommunityIcons", "color": "#FF9800" },
+    "dairyFree": { "icon": "cow-off", "library": "MaterialCommunityIcons", "color": "#00BCD4" },
+    "lowSodium": { "icon": "salt-off", "library": "MaterialCommunityIcons", "color": "#4CAF50" },
+    "noSugarAdded": { "icon": "candy-off", "library": "MaterialCommunityIcons", "color": "#4CAF50" }
+  },
+  "nutritionIcons": {
+    "carbs": { "icon": "gauge", "library": "MaterialCommunityIcons", "color": "#FF9800" },
+    "protein": { "icon": "dumbbell", "library": "MaterialCommunityIcons", "color": "#F44336" },
+    "calories": { "icon": "fire", "library": "MaterialCommunityIcons", "color": "#FF5722" },
+    "fat": { "icon": "water-percent", "library": "MaterialCommunityIcons", "color": "#FFC107" },
+    "sodium": { "icon": "shaker", "library": "MaterialCommunityIcons", "color": "#00BCD4" },
+    "fiber": { "icon": "grain", "library": "MaterialCommunityIcons", "color": "#8BC34A" }
+  },
+  "specialFeatureIcons": {
+    "veteran": { "icon": "shield-star", "library": "MaterialCommunityIcons", "color": "#003F87" },
+    "military": { "icon": "account-star", "library": "MaterialCommunityIcons", "color": "#BA0C2F" },
+    "navy": { "icon": "anchor", "library": "MaterialCommunityIcons", "color": "#003F87" },
+    "medicalCenter": { "icon": "hospital-building", "library": "MaterialCommunityIcons", "color": "#2196F3" }
+  },
+  "fallbackIcon": {
+    "icon": "silverware-fork-knife",
+    "library": "MaterialCommunityIcons",
+    "color": "#757575"
+  }
+}
