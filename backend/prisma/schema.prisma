@@ -1,0 +1,189 @@
+// VA Gourmet Database Schema
+// PostgreSQL with Prisma ORM
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model MenuItem {
+  id            Int      @id @default(autoincrement())
+  category      String   @db.VarChar(50)
+  subcategory   String?  @db.VarChar(50)
+  name          String   @db.VarChar(100)
+  description   String?  @db.Text
+  carbServings  Decimal  @default(0) @db.Decimal(3, 1)
+  highSodium    Boolean  @default(false)
+  available     Boolean  @default(true)
+  price         Decimal? @db.Decimal(6, 2)
+  imageUrl      String?  @db.VarChar(255)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  options    MenuItemOption[]
+  orderItems OrderItem[]
+  favorites  Favorite[]
+
+  @@index([category])
+  @@index([available])
+  @@map("menu_items")
+}
+
+model MenuItemOption {
+  id              Int      @id @default(autoincrement())
+  menuItemId      Int
+  optionName      String   @db.VarChar(100)
+  optionType      String?  @db.VarChar(50)
+  additionalCarbs Decimal  @default(0) @db.Decimal(3, 1)
+  additionalPrice Decimal  @default(0) @db.Decimal(6, 2)
+
+  menuItem MenuItem @relation(fields: [menuItemId], references: [id], onDelete: Cascade)
+
+  @@map("menu_item_options")
+}
+
+model Patient {
+  id                   Int       @id @default(autoincrement())
+  patientId            String    @unique @db.VarChar(50)
+  email                String?   @unique @db.VarChar(100)
+  password             String?   @db.VarChar(255)
+  firstName            String?   @db.VarChar(50)
+  lastName             String?   @db.VarChar(50)
+  roomNumber           String?   @db.VarChar(20)
+  phoneExtension       String?   @db.VarChar(10)
+  dietaryRestrictions  String[]
+  maxCarbsPerMeal      Int       @default(6)
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+
+  orders        Order[]
+  favorites     Favorite[]
+  savedOrders   SavedOrder[]
+
+  @@map("patients")
+}
+
+model Staff {
+  id             Int      @id @default(autoincrement())
+  staffId        String   @unique @db.VarChar(50)
+  email          String   @unique @db.VarChar(100)
+  password       String   @db.VarChar(255)
+  firstName      String   @db.VarChar(50)
+  lastName       String   @db.VarChar(50)
+  role           String   @db.VarChar(50) // KITCHEN_STAFF, DIETARY_COUNSELOR, ADMIN
+  phoneExtension String?  @db.VarChar(10)
+  active         Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  orderHistory OrderHistory[]
+
+  @@map("staff")
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  IN_PROGRESS
+  READY
+  DELIVERED
+  CANCELLED
+}
+
+enum MealType {
+  BREAKFAST
+  LUNCH
+  DINNER
+}
+
+model Order {
+  id                   Int          @id @default(autoincrement())
+  patientId            Int?
+  orderNumber          String       @unique @db.VarChar(20)
+  status               OrderStatus  @default(PENDING)
+  mealType             MealType?
+  totalCarbs           Decimal      @default(0) @db.Decimal(5, 1)
+  specialInstructions  String?      @db.Text
+  deliveryLocation     String?      @db.VarChar(100)
+  scheduledFor         DateTime?
+  confirmedAt          DateTime?
+  completedAt          DateTime?
+  cancelledAt          DateTime?
+  cancellationReason   String?      @db.Text
+  createdAt            DateTime     @default(now())
+  updatedAt            DateTime     @updatedAt
+
+  patient      Patient?       @relation(fields: [patientId], references: [id], onDelete: SetNull)
+  items        OrderItem[]
+  history      OrderHistory[]
+
+  @@index([patientId])
+  @@index([status])
+  @@index([scheduledFor])
+  @@map("orders")
+}
+
+model OrderItem {
+  id              Int      @id @default(autoincrement())
+  orderId         Int
+  menuItemId      Int?
+  menuItemName    String   @db.VarChar(100)
+  quantity        Int      @default(1)
+  carbServings    Decimal  @db.Decimal(5, 1)
+  selectedOptions String[]
+  itemNotes       String?  @db.Text
+  createdAt       DateTime @default(now())
+
+  order    Order     @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  menuItem MenuItem? @relation(fields: [menuItemId], references: [id])
+
+  @@index([orderId])
+  @@map("order_items")
+}
+
+model OrderHistory {
+  id         Int       @id @default(autoincrement())
+  orderId    Int
+  statusFrom String?   @db.VarChar(20)
+  statusTo   String    @db.VarChar(20)
+  changedBy  Int?
+  notes      String?   @db.Text
+  createdAt  DateTime  @default(now())
+
+  order Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  staff Staff? @relation(fields: [changedBy], references: [id])
+
+  @@map("order_history")
+}
+
+model Favorite {
+  id         Int      @id @default(autoincrement())
+  patientId  Int
+  menuItemId Int
+  createdAt  DateTime @default(now())
+
+  patient  Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  menuItem MenuItem @relation(fields: [menuItemId], references: [id], onDelete: Cascade)
+
+  @@unique([patientId, menuItemId])
+  @@map("favorites")
+}
+
+model SavedOrder {
+  id        Int      @id @default(autoincrement())
+  patientId Int
+  name      String   @db.VarChar(100)
+  mealType  MealType
+  items     Json     // Stored as JSON array of order items
+  totalCarbs Decimal @db.Decimal(5, 1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("saved_orders")
+}

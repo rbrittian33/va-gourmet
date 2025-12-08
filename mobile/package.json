@@ -1,0 +1,39 @@
+{
+  "name": "va-gourmet-mobile",
+  "version": "1.0.0",
+  "description": "VA Gourmet Food Ordering Mobile App for Veterans",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "keywords": ["va", "gourmet", "food-ordering", "react-native", "veterans"],
+  "author": "Nexus Integrations LLC",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.72.0",
+    "@react-navigation/native": "^6.1.0",
+    "@react-navigation/stack": "^6.3.0",
+    "@react-navigation/bottom-tabs": "^6.5.0",
+    "react-native-screens": "^3.29.0",
+    "react-native-safe-area-context": "^4.8.0",
+    "react-native-vector-icons": "^10.0.3",
+    "@react-native-async-storage/async-storage": "^1.21.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "@babel/runtime": "^7.23.0",
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.72.0",
+    "@types/react-native-vector-icons": "^6.4.18",
+    "typescript": "^5.3.0",
+    "jest": "^29.7.0",
+    "@testing-library/react-native": "^12.4.0"
+  }
+}

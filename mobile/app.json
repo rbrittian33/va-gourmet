@@ -1,0 +1,38 @@
+{
+  "name": "VAGourmet",
+  "displayName": "VA Gourmet",
+  "description": "Food Ordering for Perry Point VA Medical Center",
+  "version": "1.0.0",
+  "author": "Nexus Integrations LLC",
+  "expo": {
+    "name": "VA Gourmet",
+    "slug": "va-gourmet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#003F87"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nexus.vagourmet"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#003F87"
+      },
+      "package": "com.nexus.vagourmet"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
