@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VA Gourmet - Food Ordering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>VA Gourmet</h1>
+      <p class="tagline">Feeding Our Veterans with Pride and Style</p>
+    </div>
+    <div class="cart-summary" id="cartSummary">
+      <span class="cart-icon">Cart</span>
+      <span class="cart-count" id="cartCount">0</span>
+      <span class="carb-total">Carbs: <span id="totalCarbs">0</span></span>
+    </div>
+  </header>
+
+  <nav class="category-nav">
+    <button class="category-btn active" data-category="all">All</button>
+    <button class="category-btn" data-category="breakfast">Breakfast</button>
+    <button class="category-btn" data-category="lunch_dinner">Lunch/Dinner</button>
+    <button class="category-btn" data-category="beverages">Beverages</button>
+    <button class="category-btn" data-category="desserts">Desserts</button>
+  </nav>
+
+  <main>
+    <section class="menu-section">
+      <h2>Menu</h2>
+      <div class="carb-indicator" id="carbIndicator">
+        <div class="carb-bar">
+          <div class="carb-fill" id="carbFill"></div>
+        </div>
+        <p class="carb-message" id="carbMessage">Add items to start your meal</p>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <p class="loading">Loading menu...</p>
+      </div>
+    </section>
+
+    <aside class="cart-section" id="cartSection">
+      <h2>Your Order</h2>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-totals">
+          <p>Total Carb Servings: <strong id="cartTotalCarbs">0</strong></p>
+        </div>
+        <button class="place-order-btn" id="placeOrderBtn" disabled>Place Order</button>
+      </div>
+    </aside>
+  </main>
+
+  <div class="modal" id="itemModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h3 id="modalItemName"></h3>
+      <p id="modalItemDescription"></p>
+      <div class="item-details">
+        <span class="carb-badge" id="modalCarbBadge"></span>
+        <span class="sodium-badge" id="modalSodiumBadge" style="display:none">High Sodium</span>
+      </div>
+      <div class="quantity-selector">
+        <label>Quantity:</label>
+        <button class="qty-btn" id="qtyMinus">-</button>
+        <span id="itemQuantity">1</span>
+        <button class="qty-btn" id="qtyPlus">+</button>
+      </div>
+      <div class="options-section" id="optionsSection"></div>
+      <button class="add-to-cart-btn" id="addToCartBtn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="modal" id="orderModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeOrderModal">&times;</span>
+      <h3>Order Placed!</h3>
+      <p>Your order <strong id="orderNumber"></strong> has been submitted.</p>
+      <p>Total Carb Servings: <strong id="orderCarbs"></strong></p>
+      <button class="close-order-btn" id="closeOrderBtn">Close</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

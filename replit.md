@@ -1,12 +1,19 @@
 # VA Gourmet Ordering App
 
 ## Overview
-VA Gourmet is a food ordering API for the VA Gourmet dining service at Perry Point VA Medical Center. This repository contains:
+VA Gourmet is a food ordering system for the VA Gourmet dining service at Perry Point VA Medical Center. This repository contains:
 - **Backend**: NestJS API with Prisma ORM and PostgreSQL
+- **Web App**: Browser-based frontend for ordering food
 - **Mobile**: React Native app (requires native mobile build tools, cannot run in Replit)
 
 ## Current State
-The NestJS backend is fully configured and running in Replit. The database is set up with all necessary tables.
+The NestJS backend and web app are fully configured and running in Replit. The database is seeded with menu items including breakfast, lunch/dinner, beverages, and desserts.
+
+## Features
+- Browse menu items by category
+- Add items to cart with customization options
+- Real-time carbohydrate tracking with color-coded indicators (green/yellow/red)
+- Place orders with order confirmation
 
 ## Project Structure
 

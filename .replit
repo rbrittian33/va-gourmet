@@ -40,4 +40,4 @@ externalPort = 3000
 [deployment]
 deploymentTarget = "autoscale"
 run = ["bash", "-c", "cd backend && node dist/main.js"]
-build = ["bash", "-c", "cd backend && npm install && npx prisma generate && npm run build"]
+build = ["bash", "-c", "cd backend && npm install && npx prisma generate && npm run build && cp -r public dist/"]
