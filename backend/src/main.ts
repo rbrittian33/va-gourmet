@@ -8,12 +8,11 @@ async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
   const configService = app.get(ConfigService);
-  const port = configService.get('PORT') || 3000;
-  const corsOrigin = configService.get('CORS_ORIGIN')?.split(',') || ['http://localhost:19006'];
+  const port = configService.get('PORT') || 5000;
 
-  // Enable CORS for mobile app
+  // Enable CORS for all origins (Replit proxy support)
   app.enableCors({
-    origin: corsOrigin,
+    origin: true,
     credentials: true,
   });
 
@@ -35,11 +34,9 @@ async function bootstrap() {
   // Global prefix for all routes
   app.setGlobalPrefix('api');
 
-  await app.listen(port);
-  console.log(`\n🚀 VA Gourmet API is running on: http://localhost:${port}/api`);
-  console.log(`📱 Serving veterans with pride and style!`);
-  console.log(`\n📊 API Documentation: http://localhost:${port}/api`);
-  console.log(`🔗 CORS enabled for: ${corsOrigin.join(', ')}\n`);
+  await app.listen(port, '0.0.0.0');
+  console.log(`\n🚀 VA Gourmet API is running on: http://0.0.0.0:${port}/api`);
+  console.log(`📱 Serving veterans with pride and style!\n`);
 }
 
 bootstrap();

@@ -21,7 +21,14 @@
     "prisma:seed": "ts-node prisma/seed.ts",
     "prisma:studio": "prisma studio"
   },
-  "keywords": ["va", "gourmet", "food-ordering", "nestjs", "veterans", "medical-center"],
+  "keywords": [
+    "va",
+    "gourmet",
+    "food-ordering",
+    "nestjs",
+    "veterans",
+    "medical-center"
+  ],
   "author": "Nexus Integrations LLC",
   "license": "ISC",
   "dependencies": {
@@ -33,7 +40,7 @@
     "@nestjs/platform-express": "^11.1.9",
     "@nestjs/platform-socket.io": "^11.1.9",
     "@nestjs/websockets": "^11.1.9",
-    "@prisma/client": "^7.1.0",
+    "@prisma/client": "^6.19.0",
     "bcrypt": "^6.0.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.3",
@@ -52,7 +59,7 @@
     "@types/node": "^24.10.1",
     "@types/passport-jwt": "^4.0.1",
     "@types/passport-local": "^1.0.38",
-    "prisma": "^7.1.0",
+    "prisma": "^6.19.0",
     "ts-loader": "^9.5.4",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
